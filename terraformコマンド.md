@@ -9,3 +9,7 @@ terraformの実行
 terraformリソースの削除
 
 `terraform destroy`
+
+フォーマット
+
+`terraform fmt`
