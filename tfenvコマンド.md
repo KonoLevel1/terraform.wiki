@@ -9,3 +9,11 @@ tfenvのバージョン確認
 指定したバージョンのTerraformをインストール
 
 `tfenv install *.**.*`
+
+インストール済みのバージョン一覧確認
+
+`tfenv list`
+
+バージョン切り替え
+
+`tfenv use *.**.*`
