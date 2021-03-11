@@ -13,3 +13,7 @@ terraformリソースの削除
 フォーマット
 
 `terraform fmt`
+
+terraformで作成したリソースの確認
+
+`terraform show`
